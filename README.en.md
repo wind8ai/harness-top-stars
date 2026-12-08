@@ -3,7 +3,7 @@
 [中文](./README.md) | **English**
 
 > Curated High-Star Agent Harness Projects on GitHub  
-> Source: [wind8ai harness list](https://github.com/stars/wind8ai/lists/harness) · Updated: 2026-12-06
+> Source: [wind8ai harness list](https://github.com/stars/wind8ai/lists/harness) · Updated: 2026-12-08
 
 ---
 
@@ -11,27 +11,27 @@
 
 <p><a href="https://orca.dev"><img src="./assets/featured/orca.png" width="48" height="48" align="left" hspace="5" alt="Orca"></a>
 <strong>Orca</strong> — Send a bug to an agent from Slack. It can work on your machine or a remote host and notify your phone when it needs you.<br>
-<a href="https://orca.dev"><strong>orca.dev →</strong></a> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · <strong>159k ⭐</strong><br clear="left"></p>
+<a href="https://orca.dev"><strong>orca.dev →</strong></a> · <a href="https://github.com/stablyai/orca">stablyai/orca</a> · <strong>164k ⭐</strong><br clear="left"></p>
 <p><a href="https://paseo.sh"><img src="./assets/featured/paseo.png" width="48" height="48" align="left" hspace="5" alt="Paseo"></a>
 <strong>Paseo</strong> — Give each agent its own Git worktree so tasks can run in parallel. Review diffs at your desk and follow up from your phone.<br>
 <a href="https://paseo.sh"><strong>paseo.sh →</strong></a> · <a href="https://github.com/getpaseo/paseo">getpaseo/paseo</a> · <strong>27k ⭐</strong><br clear="left"></p>
 <p><a href="https://t3.codes"><img src="./assets/featured/t3-code.png" width="48" height="48" align="left" hspace="5" alt="T3 Code"></a>
 <strong>T3 Code</strong> — Hand a task from Claude to Codex in the same thread, approve the next step from your phone, then review the diff or open a pull request.<br>
-<a href="https://t3.codes"><strong>t3.codes →</strong></a> · <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> · <strong>90k ⭐</strong><br clear="left"></p>
+<a href="https://t3.codes"><strong>t3.codes →</strong></a> · <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> · <strong>93k ⭐</strong><br clear="left"></p>
 
 ---
 
 ## Contents
 
 01. [openclaw/openclaw (396k ⭐)](#1-openclawopenclaw-396k-)
-02. [deepseek-ai/deepseek-harness (291k ⭐)](#2-deepseek-aideepseek-harness-291k-)
+02. [deepseek-ai/deepseek-harness (292k ⭐)](#2-deepseek-aideepseek-harness-292k-)
 03. [NousResearch/hermes-agent (269k ⭐)](#3-nousresearchhermes-agent-269k-)
-04. [anomalyco/opencode (231k ⭐)](#4-anomalycoopencode-231k-)
-05. [stablyai/orca (159k ⭐)](#5-stablyaiorca-159k-)
+04. [anomalyco/opencode (232k ⭐)](#4-anomalycoopencode-232k-)
+05. [stablyai/orca (164k ⭐)](#5-stablyaiorca-164k-)
 06. [anthropics/claude-code (158k ⭐)](#6-anthropicsclaude-code-158k-)
-07. [openai/codex (137k ⭐)](#7-openaicodex-137k-)
+07. [openai/codex (138k ⭐)](#7-openaicodex-138k-)
 08. [earendil-works/pi (126k ⭐)](#8-earendil-workspi-126k-)
-09. [pingdotgg/t3code (90k ⭐)](#9-pingdotggt3code-90k-)
+09. [pingdotgg/t3code (93k ⭐)](#9-pingdotggt3code-93k-)
 10. [bytedance/deer-flow (86k ⭐)](#10-bytedancedeer-flow-86k-)
 11. [ruvnet/ruflo (83k ⭐)](#11-ruvnetruflo-83k-)
 12. [shareAI-lab/learn-claude-code (81k ⭐)](#12-shareai-lablearn-claude-code-81k-)
@@ -45,18 +45,18 @@
 20. [getpaseo/paseo (27k ⭐)](#20-getpaseopaseo-27k-)
 21. [different-ai/openwork (25k ⭐)](#21-different-aiopenwork-25k-)
 22. [1jehuang/jcode (22k ⭐)](#22-1jehuangjcode-22k-)
-23. [yc-software/qm (16k ⭐)](#23-yc-softwareqm-16k-)
+23. [yc-software/qm (17k ⭐)](#23-yc-softwareqm-17k-)
 24. [HKUDS/OpenHarness (16k ⭐)](#24-hkudsopenharness-16k-)
-25. [livekit/agents (15k ⭐)](#25-livekitagents-15k-)
+25. [livekit/agents (16k ⭐)](#25-livekitagents-16k-)
 26. [lsdefine/GenericAgent (15k ⭐)](#26-lsdefinegenericagent-15k-)
 27. [holaboss-ai/holaOS (11k ⭐)](#27-holaboss-aiholaos-11k-)
 28. [langchain-ai/open-swe (11k ⭐)](#28-langchain-aiopen-swe-11k-)
 29. [aden-hive/hive (11k ⭐)](#29-aden-hivehive-11k-)
 30. [MoonshotAI/kimi-code (8.4k ⭐)](#30-moonshotaikimi-code-84k-)
-31. [generalaction/emdash (6.3k ⭐)](#31-generalactionemdash-63k-)
+31. [generalaction/emdash (6.4k ⭐)](#31-generalactionemdash-64k-)
 32. [microsoft/CUAWright (6.1k ⭐)](#32-microsoftcuawright-61k-)
 33. [SenteLabsAI/OpenExecutive (5.9k ⭐)](#33-sentelabsaiopenexecutive-59k-)
-34. [chaitin/MonkeyCode (5.4k ⭐)](#34-chaitinmonkeycode-54k-)
+34. [chaitin/MonkeyCode (5.5k ⭐)](#34-chaitinmonkeycode-55k-)
 35. [thirdlayerinc/autoagent (4.6k ⭐)](#35-thirdlayerincautoagent-46k-)
 36. [cosmicstack-labs/mercury-agent (4.1k ⭐)](#36-cosmicstack-labsmercury-agent-41k-)
 37. [shepherd-agents/shepherd (2.7k ⭐)](#37-shepherd-agentsshepherd-27k-)
@@ -67,7 +67,7 @@
 ## 1. openclaw/openclaw (396k ⭐)
 
 **🔗** https://github.com/openclaw/openclaw  
-**🍴** Forks 83k | **🔄** Updated 2026-12-06  
+**🍴** Forks 83k | **🔄** Updated 2026-12-08  
 **👤** OpenClaw official team, the leading open-source project in personal AI assistants
 
 > Your own personal AI assistant. Any OS. Any platform. The lobster way. 🦞
@@ -76,7 +76,7 @@
 
 ---
 
-## 2. deepseek-ai/deepseek-harness (291k ⭐)
+## 2. deepseek-ai/deepseek-harness (292k ⭐)
 
 **🔗** https://github.com/deepseek-ai/deepseek-harness  
 **🍴** Forks 37k | **🔄** Updated 2026-12-05  
@@ -91,7 +91,7 @@
 ## 3. NousResearch/hermes-agent (269k ⭐)
 
 **🔗** https://github.com/NousResearch/hermes-agent  
-**🍴** Forks 61k | **🔄** Updated 2026-12-06  
+**🍴** Forks 61k | **🔄** Updated 2026-12-08  
 **👤** Nous Research — open-source AI research team, known for the Hermes model series
 
 > An Agent that grows with you. Python implementation, focused on open-ended Agent capability evolution.
@@ -100,10 +100,10 @@
 
 ---
 
-## 4. anomalyco/opencode (231k ⭐)
+## 4. anomalyco/opencode (232k ⭐)
 
 **🔗** https://github.com/anomalyco/opencode  
-**🍴** Forks 32k | **🔄** Updated 2026-12-06  
+**🍴** Forks 32k | **🔄** Updated 2026-12-08  
 **👤** Anomaly.co team, focused on AI coding tools and developer platforms
 
 > Open-source coding agent, terminal-driven intelligent code assistant.
@@ -112,10 +112,10 @@
 
 ---
 
-## 5. stablyai/orca (159k ⭐)
+## 5. stablyai/orca (164k ⭐)
 
 **🔗** https://github.com/stablyai/orca  
-**🍴** Forks 10k | **🔄** Updated 2026-12-06  
+**🍴** Forks 11k | **🔄** Updated 2026-12-08  
 **👤** Stably — maintainers of the Orca coding-agent workspace
 
 > Send a fix from Slack and get pinged when a bot needs you. Run Claude Code, Codex, and other agents in parallel worktrees on local, SSH, or cloud machines, with terminals, a browser, and diffs in one workspace.
@@ -127,7 +127,7 @@
 ## 6. anthropics/claude-code (158k ⭐)
 
 **🔗** https://github.com/anthropics/claude-code  
-**🍴** Forks 25k | **🔄** Updated 2026-12-06  
+**🍴** Forks 25k | **🔄** Updated 2026-12-07  
 **👤** Anthropic official team, leading AI safety research institution
 
 > Claude Code is an agentic coding tool running in your terminal. It understands your codebase and accelerates development by executing routine tasks, explaining complex code, and handling git workflows.
@@ -136,10 +136,10 @@
 
 ---
 
-## 7. openai/codex (137k ⭐)
+## 7. openai/codex (138k ⭐)
 
 **🔗** https://github.com/openai/codex  
-**🍴** Forks 22k | **🔄** Updated 2026-12-06  
+**🍴** Forks 22k | **🔄** Updated 2026-12-08  
 **👤** OpenAI — team behind the Codex coding agent
 
 > OpenAI's lightweight terminal coding agent for understanding tasks in local codebases, editing files, running commands, and handling Git workflows.
@@ -151,7 +151,7 @@
 ## 8. earendil-works/pi (126k ⭐)
 
 **🔗** https://github.com/earendil-works/pi  
-**🍴** Forks 16k | **🔄** Updated 2026-12-06  
+**🍴** Forks 16k | **🔄** Updated 2026-12-08  
 **👤** earendil-works — AI Agent toolchain development team
 
 > AI agent toolkit: coding agent CLI, unified LLM API, TUI & Web UI libraries, Slack bot, vLLM pods. TypeScript implementation.
@@ -160,10 +160,10 @@
 
 ---
 
-## 9. pingdotgg/t3code (90k ⭐)
+## 9. pingdotgg/t3code (93k ⭐)
 
 **🔗** https://github.com/pingdotgg/t3code  
-**🍴** Forks 16k | **🔄** Updated 2026-12-06  
+**🍴** Forks 16k | **🔄** Updated 2026-12-08  
 **👤** T3 Code team
 
 > Hand work from Claude to Codex and approve it on your phone. Desktop, web, and mobile clients share the same threads. Each thread can use its own Git worktree for reviewing diffs and opening pull requests.
@@ -175,7 +175,7 @@
 ## 10. bytedance/deer-flow (86k ⭐)
 
 **🔗** https://github.com/bytedance/deer-flow  
-**🍴** Forks 12k | **🔄** Updated 2026-12-06  
+**🍴** Forks 12k | **🔄** Updated 2026-12-08  
 **👤** ByteDance — parent company of TikTok/Douyin, global leading internet technology company
 
 > Open-source long-horizon SuperAgent harness for research, coding, and creation. Built-in sandbox, memory, tools, Skills, and sub-agent coordination, supporting multi-level agentic workloads.
@@ -187,7 +187,7 @@
 ## 11. ruvnet/ruflo (83k ⭐)
 
 **🔗** https://github.com/ruvnet/ruflo  
-**🍴** Forks 9.8k | **🔄** Updated 2026-12-05  
+**🍴** Forks 9.8k | **🔄** Updated 2026-12-07  
 **👤** ruvnet — active Claude ecosystem builder, focused on multi-agent orchestration platforms
 
 > Leading Agent orchestration platform for Claude. Deploy intelligent multi-Agent clusters, coordinate autonomous workflows, and build conversational AI systems. TypeScript implementation.
@@ -211,7 +211,7 @@
 ## 13. code-yeongyu/oh-my-openagent (71k ⭐)
 
 **🔗** https://github.com/code-yeongyu/oh-my-openagent  
-**🍴** Forks 5.9k | **🔄** Updated 2026-12-06  
+**🍴** Forks 5.9k | **🔄** Updated 2026-12-08  
 **👤** YeonGyu-Kim — @sionic-ai engineer, hacker-style independent developer
 
 > omo: the best Agent Harness (formerly oh-my-opencode). TypeScript implementation.
@@ -223,7 +223,7 @@
 ## 14. agno-agi/agno (43k ⭐)
 
 **🔗** https://github.com/agno-agi/agno  
-**🍴** Forks 6.4k | **🔄** Updated 2026-12-06  
+**🍴** Forks 6.4k | **🔄** Updated 2026-12-07  
 **👤** Agno — team behind the Agno and AgentOS agent platform
 
 > Python framework and runtime for building, running, and managing agent platforms through the Agno SDK, AgentOS runtime, and web UI, with persistent storage, memory, integrations, human approval, observability, access control, and multi-channel interfaces.
@@ -247,7 +247,7 @@
 ## 16. Yeachan-Heo/oh-my-claudecode (41k ⭐)
 
 **🔗** https://github.com/Yeachan-Heo/oh-my-claudecode  
-**🍴** Forks 3.7k | **🔄** Updated 2026-12-05  
+**🍴** Forks 3.7k | **🔄** Updated 2026-12-08  
 **👤** YeaChan Heo — Sionic AI engineer, focused on multi-agent team orchestration
 
 > Team-oriented multi-agent orchestration system for Claude Code. TypeScript implementation, focused on team-level multi-agent collaboration for Claude Code.
@@ -259,7 +259,7 @@
 ## 17. conductor-oss/conductor (33k ⭐)
 
 **🔗** https://github.com/conductor-oss/conductor  
-**🍴** Forks 1.1k | **🔄** Updated 2026-12-05  
+**🍴** Forks 1.1k | **🔄** Updated 2026-12-08  
 **👤** Conductor OSS — open-source workflow engine project, derived from Netflix Conductor
 
 > Event-driven agentic workflow engine providing durable, highly resilient execution for applications and AI Agents. Java implementation.
@@ -271,7 +271,7 @@
 ## 18. Kilo-Org/kilocode (28k ⭐)
 
 **🔗** https://github.com/Kilo-Org/kilocode  
-**🍴** Forks 3.4k | **🔄** Updated 2026-12-06  
+**🍴** Forks 3.4k | **🔄** Updated 2026-12-08  
 **👤** Kilo-Org — open-source developer
 
 > Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
@@ -295,7 +295,7 @@
 ## 20. getpaseo/paseo (27k ⭐)
 
 **🔗** https://github.com/getpaseo/paseo  
-**🍴** Forks 3.3k | **🔄** Updated 2026-12-06  
+**🍴** Forks 3.4k | **🔄** Updated 2026-12-08  
 **👤** Paseo — maintainers of the multi-agent development environment
 
 > Run agents in parallel worktrees and check in by phone. Desktop, web, mobile, and CLI clients connect to the same daemon to follow sessions, approve actions, and review diffs across devices.
@@ -307,7 +307,7 @@
 ## 21. different-ai/openwork (25k ⭐)
 
 **🔗** https://github.com/different-ai/openwork  
-**🍴** Forks 2.5k | **🔄** Updated 2026-12-06  
+**🍴** Forks 2.5k | **🔄** Updated 2026-12-08  
 **👤** Different AI — team behind the OpenWork open-source AI workflow platform
 
 > Open-source cross-platform AI workflow desktop app and MCP layer for reusing skills, MCPs, and connected services across Codex, Claude Code, Cursor, teams, and machines.
@@ -319,7 +319,7 @@
 ## 22. 1jehuang/jcode (22k ⭐)
 
 **🔗** https://github.com/1jehuang/jcode  
-**🍴** Forks 2.6k | **🔄** Updated 2026-12-06  
+**🍴** Forks 2.6k | **🔄** Updated 2026-12-08  
 **👤** Jeremy Huang (1jehuang) — creator of the jcode coding agent
 
 > Rust-based terminal coding-agent harness with a TUI, MCP integration, and multi-model support for intelligent coding tasks in local projects.
@@ -328,10 +328,10 @@
 
 ---
 
-## 23. yc-software/qm (16k ⭐)
+## 23. yc-software/qm (17k ⭐)
 
 **🔗** https://github.com/yc-software/qm  
-**🍴** Forks 2k | **🔄** Updated 2026-12-06  
+**🍴** Forks 2k | **🔄** Updated 2026-12-08  
 **👤** Y Combinator (yc-software) — team behind the QM collaborative agent harness
 
 > Multiplayer agent harness for teams across Slack and the web, with personal and shared scopes, scoped memory and permissions, durable sandboxes, background work, and pluggable coding-agent harnesses.
@@ -352,10 +352,10 @@
 
 ---
 
-## 25. livekit/agents (15k ⭐)
+## 25. livekit/agents (16k ⭐)
 
 **🔗** https://github.com/livekit/agents  
-**🍴** Forks 4.3k | **🔄** Updated 2026-12-06  
+**🍴** Forks 4.3k | **🔄** Updated 2026-12-07  
 **👤** LiveKit — open-source WebRTC and realtime AI infrastructure team
 
 > Server-side framework for realtime voice and multimodal AI agents, integrating STT, LLMs, TTS, WebRTC, telephony, job scheduling, MCP, and testing.
@@ -391,7 +391,7 @@
 ## 28. langchain-ai/open-swe (11k ⭐)
 
 **🔗** https://github.com/langchain-ai/open-swe  
-**🍴** Forks 1.3k | **🔄** Updated 2026-12-06  
+**🍴** Forks 1.3k | **🔄** Updated 2026-12-08  
 **👤** LangChain — open-swe asynchronous coding agent team
 
 > LangChain's open-source asynchronous coding agent for long-running autonomous issue and PR workflows.
@@ -415,7 +415,7 @@
 ## 30. MoonshotAI/kimi-code (8.4k ⭐)
 
 **🔗** https://github.com/MoonshotAI/kimi-code  
-**🍴** Forks 1.4k | **🔄** Updated 2026-12-06  
+**🍴** Forks 1.4k | **🔄** Updated 2026-12-08  
 **👤** Moonshot AI — team behind Kimi Code
 
 > Moonshot AI's Kimi Code CLI, providing a terminal entry point and extensible coding environment for next-generation agent workflows.
@@ -424,10 +424,10 @@
 
 ---
 
-## 31. generalaction/emdash (6.3k ⭐)
+## 31. generalaction/emdash (6.4k ⭐)
 
 **🔗** https://github.com/generalaction/emdash  
-**🍴** Forks 695 | **🔄** Updated 2026-12-05  
+**🍴** Forks 697 | **🔄** Updated 2026-12-08  
 **👤** General Action — team behind the Emdash open-source agentic development environment
 
 > Open-source agentic development environment for running multiple coding agents in parallel across providers, with workspace isolation and orchestration for team development.
@@ -451,7 +451,7 @@
 ## 33. SenteLabsAI/OpenExecutive (5.9k ⭐)
 
 **🔗** https://github.com/SenteLabsAI/OpenExecutive  
-**🍴** Forks 642 | **🔄** Updated 2026-12-05  
+**🍴** Forks 641 | **🔄** Updated 2026-12-08  
 **👤** Sente Labs AI — maintainers of the OpenExecutive multi-agent executive team
 
 > AI-powered virtual executive team that presents one coherent executive persona backed by eight specialist agents, with a FastAPI backend and Next.js interface.
@@ -460,10 +460,10 @@
 
 ---
 
-## 34. chaitin/MonkeyCode (5.4k ⭐)
+## 34. chaitin/MonkeyCode (5.5k ⭐)
 
 **🔗** https://github.com/chaitin/MonkeyCode  
-**🍴** Forks 825 | **🔄** Updated 2026-12-04  
+**🍴** Forks 829 | **🔄** Updated 2026-12-07  
 **👤** chaitin — open-source developer
 
 > AI coding platform for teams
@@ -487,7 +487,7 @@
 ## 36. cosmicstack-labs/mercury-agent (4.1k ⭐)
 
 **🔗** https://github.com/cosmicstack-labs/mercury-agent  
-**🍴** Forks 428 | **🔄** Updated 2026-12-05  
+**🍴** Forks 428 | **🔄** Updated 2026-12-08  
 **👤** cosmicstack-labs — open-source developer
 
 > Soul-driven AI agent with permission-hardened tools, token budgets, and multi-channel access. Runs 24/7 from CLI or Telegram.
@@ -524,11 +524,11 @@
 ### 🦞 Harness Frameworks & Runtimes
 
 - [openclaw](#1-openclawopenclaw-396k-) — Your own personal AI assistant
-- [opencode](#4-anomalycoopencode-231k-) — Open-source coding agent, terminal-driven intelligent code a…
-- [Orca](#5-stablyaiorca-159k-) — Send a fix from Slack and get pinged when a bot needs you
+- [opencode](#4-anomalycoopencode-232k-) — Open-source coding agent, terminal-driven intelligent code a…
+- [Orca](#5-stablyaiorca-164k-) — Send a fix from Slack and get pinged when a bot needs you
 - [claude-code](#6-anthropicsclaude-code-158k-) — Claude Code is an agentic coding tool running in your termin…
 - [pi](#8-earendil-workspi-126k-) — AI agent toolkit: coding agent CLI, unified LLM API, TUI & W…
-- [T3 Code](#9-pingdotggt3code-90k-) — Hand work from Claude to Codex and approve it on your phone
+- [T3 Code](#9-pingdotggt3code-93k-) — Hand work from Claude to Codex and approve it on your phone
 - [deer-flow](#10-bytedancedeer-flow-86k-) — Open-source long-horizon SuperAgent harness for research, co…
 - [learn-claude-code](#12-shareai-lablearn-claude-code-81k-) — Bash is all you need — a nano claude code-style Agent Harnes…
 - [oh-my-openagent](#13-code-yeongyuoh-my-openagent-71k-) — omo: the best Agent Harness (formerly oh-my-opencode)
@@ -540,14 +540,14 @@
 
 ### 🔀 Multi-Agent Orchestration
 
-- [deepseek-harness](#2-deepseek-aideepseek-harness-291k-) — DeepSeek's open-source agent harness, built on Cordis around…
+- [deepseek-harness](#2-deepseek-aideepseek-harness-292k-) — DeepSeek's open-source agent harness, built on Cordis around…
 - [hermes-agent](#3-nousresearchhermes-agent-269k-) — An Agent that grows with you
-- [opencode](#4-anomalycoopencode-231k-) — Open-source coding agent, terminal-driven intelligent code a…
-- [Orca](#5-stablyaiorca-159k-) — Send a fix from Slack and get pinged when a bot needs you
+- [opencode](#4-anomalycoopencode-232k-) — Open-source coding agent, terminal-driven intelligent code a…
+- [Orca](#5-stablyaiorca-164k-) — Send a fix from Slack and get pinged when a bot needs you
 - [claude-code](#6-anthropicsclaude-code-158k-) — Claude Code is an agentic coding tool running in your termin…
-- [codex](#7-openaicodex-137k-) — OpenAI's lightweight terminal coding agent for understanding…
+- [codex](#7-openaicodex-138k-) — OpenAI's lightweight terminal coding agent for understanding…
 - [pi](#8-earendil-workspi-126k-) — AI agent toolkit: coding agent CLI, unified LLM API, TUI & W…
-- [T3 Code](#9-pingdotggt3code-90k-) — Hand work from Claude to Codex and approve it on your phone
+- [T3 Code](#9-pingdotggt3code-93k-) — Hand work from Claude to Codex and approve it on your phone
 - [deer-flow](#10-bytedancedeer-flow-86k-) — Open-source long-horizon SuperAgent harness for research, co…
 - [ruflo](#11-ruvnetruflo-83k-) — Leading Agent orchestration platform for Claude
 - [learn-claude-code](#12-shareai-lablearn-claude-code-81k-) — Bash is all you need — a nano claude code-style Agent Harnes…
@@ -560,15 +560,15 @@
 - [Paseo](#20-getpaseopaseo-27k-) — Run agents in parallel worktrees and check in by phone
 - [openwork](#21-different-aiopenwork-25k-) — Open-source cross-platform AI workflow desktop app and MCP l…
 - [jcode](#22-1jehuangjcode-22k-) — Rust-based terminal coding-agent harness with a TUI, MCP int…
-- [qm](#23-yc-softwareqm-16k-) — Multiplayer agent harness for teams across Slack and the web…
+- [qm](#23-yc-softwareqm-17k-) — Multiplayer agent harness for teams across Slack and the web…
 - [OpenHarness](#24-hkudsopenharness-16k-) — "OpenHarness: Open Agent Harness with a Built-in Personal Ag…
-- [agents](#25-livekitagents-15k-) — Server-side framework for realtime voice and multimodal AI a…
+- [agents](#25-livekitagents-16k-) — Server-side framework for realtime voice and multimodal AI a…
 - [GenericAgent](#26-lsdefinegenericagent-15k-) — Self-evolving agent: grows skill tree from 3
 - [holaOS](#27-holaboss-aiholaos-11k-) — Open-source All in One AI agent workspace
 - [open-swe](#28-langchain-aiopen-swe-11k-) — LangChain's open-source asynchronous coding agent for long-r…
 - [hive](#29-aden-hivehive-11k-) — Multi-Agent Harness for Production AI
 - [kimi-code](#30-moonshotaikimi-code-84k-) — Moonshot AI's Kimi Code CLI, providing a terminal entry poin…
-- [emdash](#31-generalactionemdash-63k-) — Open-source agentic development environment for running mult…
+- [emdash](#31-generalactionemdash-64k-) — Open-source agentic development environment for running mult…
 - [OpenExecutive](#33-sentelabsaiopenexecutive-59k-) — AI-powered virtual executive team that presents one coherent…
 - [autoagent](#35-thirdlayerincautoagent-46k-) — Autonomous optimization loop for agent-harness engineering, …
 - [mercury-agent](#36-cosmicstack-labsmercury-agent-41k-) — Soul-driven AI agent with permission-hardened tools, token b…
@@ -583,7 +583,7 @@
 
 - [openhuman](#15-tinyhumansaiopenhuman-43k-) — Your personal AI super intelligence
 - [CUAWright](#32-microsoftcuawright-61k-) — Microsoft's open-source SWE-style browser and desktop agent …
-- [MonkeyCode](#34-chaitinmonkeycode-54k-) — AI coding platform for teams
+- [MonkeyCode](#34-chaitinmonkeycode-55k-) — AI coding platform for teams
 
 
 ---
@@ -603,4 +603,4 @@ Linked projects remain under their respective upstream licenses.
 
 ---
 
-*Curated by wind8 | 2026-12-06*
+*Curated by wind8 | 2026-12-08*
